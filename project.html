@@ -1,0 +1,690 @@
+<!doctype html>
+<html class="no-js" lang="en">
+
+
+<!-- Mirrored from xinterio-demo.pbminfotech.com/html-demo/portfolio-sortable-grid-col-4.html by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 19 Dec 2024 12:07:59 GMT -->
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <title>Sortable Grid Col 4 – Xinterio Demo1 HTML Template</title>
+    <meta name="robots" content="noindex, follow">
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="images/fevicon.png">
+
+    <!-- CSS
+        ============================================ -->
+	<!-- Bootstrap CSS -->
+	<link rel="stylesheet" href="css/bootstrap.min.css">
+	<!-- Fontawesome -->
+	<link rel="stylesheet" href="css/fontawesome.css">
+	<!-- Flaticon -->
+	<link rel="stylesheet" href="css/flaticon.css">
+	<!-- Base Icons -->
+	<link rel="stylesheet" href="css/pbminfotech-base-icons.css"> 
+	<!-- Themify Icons -->
+	<link rel="stylesheet" href="css/themify-icons.css">
+	<!-- Swiper -->
+	<link rel="stylesheet" href="css/swiper.min.css">
+	<!-- Magnific -->
+	<link rel="stylesheet" href="css/magnific-popup.css"> 
+	<!-- Shortcode CSS -->
+	<link rel="stylesheet" href="css/shortcode.css">
+	<!-- Base CSS -->
+	<link rel="stylesheet" href="css/base.css">
+	<!-- Style CSS -->
+	<link rel="stylesheet" href="css/style.css">
+	<!-- Responsive CSS -->
+	<link rel="stylesheet" href="css/responsive.css">
+
+	<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+
+	<script src="https://code.jquery.com/jquery-3.2.1.slim.min.js" ></script>
+	<script src="https://cdn.jsdelivr.net/npm/popper.js@1.12.9/dist/umd/popper.min.js" ></script>
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/js/bootstrap.min.js" ></script>
+	<style>
+		@media (max-width: 1200px) {
+			.navbar-toggler {
+				color:black
+		   }
+		}
+		.pbmit-featured-wrapper img {
+    width: 100%; /* Ensures the image fills its container */
+    height: 380px; /* Sets a uniform height */
+    object-fit: cover; /* Crops the image to fit while maintaining aspect ratio */
+    transition: transform 0.3s ease; /* Optional: Smooth zoom effect on hover */
+}
+
+.pbmit-featured-wrapper img:hover {
+    transform: scale(1.05); /* Optional: Slight zoom effect on hover */
+}
+
+/* Default layout for larger screens */
+
+.pbmit-element-posts-wrapper{
+	margin-top:30px;
+}
+/* Mobile view (max-width: 768px) */
+@media (max-width: 768px) {
+    .pbmit-sortable-list-ul {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr); /* 3 equal columns */
+        grid-gap: 10px; /* Space between items */
+        list-style-type: none;
+        padding: 0;
+        margin: 0;
+    }
+
+    .pbmit-sortable-list-ul li {
+        margin-bottom: 10px; /* Space between items */
+    }
+
+
+}
+
+@media (max-width: 750px) {
+	.pbmit-element-posts-wrapper {
+	  display: flex;
+	  flex-wrap: wrap;
+	  gap: 0px; /* Uniform spacing between items */
+	  margin-right:-20px;
+	  margin-top:10px;
+
+	}
+	.pbmit-ele-portfolio {
+	  flex: 0 0 calc(50% - 10px); /* Two columns with proper spacing */
+	  max-width: calc(60% - 10px);
+	margin-left:-30px;
+	  margin-top:50px;
+
+	}
+	.pbmit-featured-img-wrapper {
+	  width: 250px;
+	  height:200px;
+	  overflow: hidden;
+	  position: relative;
+	}
+	.pbmit-featured-img-wrapper img {
+	  width: 250px;
+	  height: 250px;
+	  object-fit: cover; 
+	  display: block; 
+	}
+  }
+
+  @media (max-width: 350px) {
+	.pbmit-element-posts-wrapper {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 10px; /* Uniform spacing between items */
+		margin-right: -27px;
+	}
+	.pbmit-ele-portfolio {
+		flex: 0 0 calc(50% - 10px); /* Two columns with proper spacing */
+		max-width: calc(50% - 10px);
+		margin-left: -1px;
+		margin-top: 20px;
+	}
+}
+
+@media (max-width: 450px) {
+	.pbmit-element-posts-wrapper {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 10px; /* Uniform spacing between items */
+		margin-right: -27px;
+	}
+	.pbmit-ele-portfolio {
+		flex: 0 0 calc(50% - 10px); /* Two columns with proper spacing */
+		max-width: calc(50% - 10px);
+		margin-left: -1px;
+		margin-top: 20px;
+	}
+}
+
+
+  
+ 
+  /* Basic Styling */
+.pbmit-sortable-list-ul {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+	display: flex;
+	flex-wrap: wrap; /* Allows items to wrap into rows */
+	justify-content: center; /* Centers the items horizontally */
+
+  }
+  
+  .pbmit-sortable-list-ul li {
+	margin: 0; /* Remove default margin */
+	width: 120px; /* Fixed width for each item */
+	height: 50px; /* Fixed height for consistent box size */
+	display: flex;
+	align-items: center; /* Vertically center content */
+	justify-content: center; /* Horizontally center content */
+	border: 1px solid #ddd; /* Add border for outline */
+	background: #f0f0f0; /* Optional: Add background color */
+	text-align: center;
+
+
+  }
+  
+  /* Highlight selected link */
+  .pbmit-sortable-link.pbmit-selected {
+	background-color: #007bff; /* Highlight color */
+	color: white;
+	border-color: #007bff;
+  }
+  
+  /* Mobile view with 2 columns */
+  @media (max-width: 767px) {
+	.pbmit-sortable-list-ul {
+	  display: grid; /* Switch to grid layout */
+	  grid-template-columns: repeat(2, 1fr); /* 2 equal-width columns */
+	  justify-items: center; /* Align items horizontally */
+	}
+  
+	.pbmit-sortable-link {
+	  width: 200px; /* Stretch link to fill the box */
+	  height: 100%; /* Fill the entire box height */
+	  display: flex;
+	  align-items: center; /* Center text vertically */
+	  justify-content: center; /* Center text horizontally */
+	}
+  }
+  
+  .pbmit-sortable-list li{
+
+    color:black;
+	border-radius:0px;
+}
+  
+.pbmit-sortable-list-ul li a{
+	min-width: 120px;
+	border-radius:1px;
+	height:50px;
+	text-align: center;
+}
+
+	</style>
+</head>
+
+<body>
+
+    <!-- Page Wrapper -->
+    <div class="page-wrapper">
+
+		<!-- Header Main Area -->
+		<header class="site-header header-style-1">
+			<div class="pbmit-header-overlay">
+				<div class="pbmit-main-header-area">
+					<div class="container-fluid">
+						<div class="pbmit-header-content d-flex justify-content-between align-items-center">
+							<div class="pbmit-logo-button-area d-flex justify-content-between align-items-center">
+								<div class="site-branding">
+									<h1 class="site-title">
+										<a href="index.html">
+											<img class="logo-img" src="images/logo.png" alt="nook interiors">
+										</a>
+									</h1>
+									<div class="pbmit-sticky-corner  pbmit-top-right-corner">
+										<svg width="20" height="20" viewBox="0 0 20 20" fill="" xmlns="http://www.w3.org/2000/svg">
+											   <path d="M20 20V0C20 16 16 20 0 20H20Z" fill="red"></path>
+										</svg>
+									</div>
+									<div class="pbmit-sticky-corner pbmit-bottom-left-corner">
+										<svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+											   <path d="M20 20V0C20 12 12 20 0 20H20Z" fill="red"></path>
+										</svg>
+									</div>
+								</div>
+								<div class="pbmit-button-box">
+									<div class="pbmit-header-button">
+										<a href="tel:+91 8056080641" style="color:black">
+											<span class="pbmit-header-button-text-1" style="color:black">+91 8056080641</span>			
+											<span class="pbmit-header-button-text-2" style="color:black">tel:+91 8056080641</span>		
+										</a>
+									</div>
+								</div>
+							</div>
+							<div class="site-navigation">
+								<nav class="main-menu navbar-expand-xl navbar-light">
+									<div class="navbar-header">
+
+										<!-- Toggle Button --> 
+										<button class="navbar-toggler" type="button">
+											<i class="pbmit-base-icon-menu-1"></i>
+										</button>
+									</div>
+
+									<div class="container-fluid">
+										<div class="navbar-header">
+											<div class="icon-trigger">
+												<button type="button" class="pbmit-button-text btn btn-info signup" data-toggle="modal" data-target="#exampleModal">
+													<i class="fas fa-user"></i>
+												</button>
+											</div>
+										</div>
+							
+									</div>
+									<div class="pbmit-mobile-menu-bg"></div>
+									<div class="collapse navbar-collapse clearfix show" id="pbmit-menu">
+										<div class="pbmit-menu-wrap">
+											<span class="closepanel">
+												<svg class="qodef-svg--close qodef-m" xmlns="http://www.w3.org/2000/svg" width="20.163" height="20.163" viewBox="0 0 26.163 26.163">
+													<rect width="36" height="1" transform="translate(0.707) rotate(45)"></rect>
+													<rect width="36" height="1" transform="translate(0 25.456) rotate(-45)"></rect>
+												</svg>
+											</span>
+											<ul class="navigation clearfix" >
+												
+														<li  ><a href="index.html" style="color:black;">Home</a></li>
+														<li><a href="about-us.html" style="color:black;">About Us</a></li>
+														<li><a href="service.html" style="color:black;" >Services</a></li>
+														<li class="active"><a href="project.html" >Project</a></li>
+														<li><a href="contact-us.html" style="color:black;">Contact Us</a></li>
+											</ul>
+										</div>
+									</div>
+								</nav>
+							</div>
+							<div class="pbmit-right-box d-flex align-items-center">
+							
+								<div class="pbmit-button-box-second" >
+									<a class="pbmit-btn" href="#">
+										<span class="pbmit-button-content-wrapper" >
+											<button type="button" class="pbmit-button-text" data-toggle="modal" data-target="#exampleModal">
+												Book Consult
+											  </button>
+										</span>
+									</a>
+									
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</header>
+		<!-- Header Main Area End Here -->
+  <!-- Modal -->
+  <div class="modal fade" id="exampleModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
+	<div class="modal-dialog" role="document">
+	  <div class="modal-content">
+		<div class="modal-header">
+		  <h5 class="modal-title" id="exampleModalLabel">Contact Form</h5>
+		  <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+			<span aria-hidden="true">&times;</span>
+		  </button>
+		</div>
+		<div class="modal-body">
+			<form action="https://api.web3forms.com/submit" method="POST">
+				<input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE">
+
+				<div class="row">
+					
+					<div class="col-md-6">
+						<input type="text" class="form-control" placeholder="Your Name *" name="name" required>
+					</div>
+					<div class="col-md-6">
+						<input type="tel" class="form-control" placeholder="Your Phone *" name="phone" required>
+					</div>
+					<div class="col-md-6">
+						<input type="email" class="form-control" placeholder="Your Email *" name="email" required>
+					</div>
+					
+					<div class="col-md-6">
+						<input type="text" class="form-control" placeholder="Subject" name="subject" required>
+					</div>
+					<div class="col-md-12">
+						<textarea name="message" cols="40" rows="10" class="form-control" placeholder="Message" required></textarea>
+					</div>
+					
+					<div class="col-md-12">
+						<button class="pbmit-btn pbmit-btn-outline">
+							<i class="form-btn-loader fa fa-circle-o-notch fa-spin fa-fw margin-bottom d-none"></i>
+							<span class="pbmit-button-content-wrapper">
+								<span class="pbmit-button-text">Submit Now</span>
+							</span>
+						</button>
+					</div>
+					<div class="col-md-12 col-lg-12 message-status"></div>
+				</div>
+			</form> 
+		</div>
+		
+	  </div>
+	</div>
+  </div>
+
+		<!-- Title Bar -->
+		<div class="pbmit-title-bar-wrapper">
+			<div class="container">
+				<div class="pbmit-title-bar-content">
+					<div class="pbmit-title-bar-content-inner">
+						<div class="pbmit-tbar">
+							<div class="pbmit-tbar-inner container">
+								<h1 class="pbmit-tbar-title">Projects</h1>
+							</div>
+						</div>
+						<div class="pbmit-breadcrumb">
+							<div class="pbmit-breadcrumb-inner">
+							
+								<span class="sep">
+									<i class="pbmit-base-icon-angle-right"></i>
+								</span>
+								<span><span class="post-root post post-post current-item"> Sortable Grid Col 4</span></span>
+							</div>
+						</div>
+					</div>
+				</div> 
+			</div> 
+		</div>
+		<!-- Title Bar End-->
+
+        <!-- Page Content -->
+        <div class="page-content">   
+            
+        <!-- Portfolio Sortable Col 4 Start -->
+		<section class="section-md pbmit-sortable-yes pbmit-element-column-four">
+			<div class="container-fluid px-4">
+				<div class="pbmit-sortable-list">
+					<ul class="pbmit-sortable-list-ul">
+						<li><a href="#" class="pbmit-sortable-link pbmit-selected" data-sortby="*">All</a></li>
+						<li><a href="#" class="pbmit-sortable-link" data-sortby="architecture" style="margin-left:-20px;">Architecture</a></li>
+						<li><a href="#" class="pbmit-sortable-link" data-sortby="bedroom" style="margin-left:-20px;">Bedroom</a></li>
+						<li><a href="#" class="pbmit-sortable-link" data-sortby="diningroom" style="margin-left:-20px;">Dining</a></li>
+						<li><a href="#" class="pbmit-sortable-link" data-sortby="kitchen" style="margin-left:-20px;">Kitchen</a></li>
+						<li><a href="#" class="pbmit-sortable-link" data-sortby="bathroom" style="margin-left:-20px;">Bathroom</a></li>
+					</ul>
+				</div>
+				
+				<div class="pbmit-element-posts-wrapper row multi-columns-row">
+					<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 bedroom col-md-6 col-lg-3">
+						<div class="pbminfotech-post-content">
+							<div class="pbmit-featured-img-wrapper">
+								<div class="pbmit-featured-wrapper">
+									<img src="images/portfolio/living room.jpg" class="img-fluid" alt="">
+								</div>
+							</div>
+							<div class="pbminfotech-box-content">
+								<div class="pbminfotech-titlebox">
+									<div class="pbmit-port-cat">
+										<a href="#" rel="tag">Living Room</a>
+									</div>
+									
+								</div>
+							</div>
+						</div>
+					</article>
+					<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 bedroom col-md-6 col-lg-3">
+						<div class="pbminfotech-post-content">
+							<div class="pbmit-featured-img-wrapper">
+								<div class="pbmit-featured-wrapper">
+									<img src="images/portfolio/master bedroom.jpg" class="img-fluid" alt="">
+								</div>
+							</div>
+							<div class="pbminfotech-box-content">
+								<div class="pbminfotech-titlebox">
+									<div class="pbmit-port-cat">
+										<a href="#" rel="tag">Bedroom</a>
+									</div>
+								
+								</div>
+							</div>
+						</div>
+					</article>
+					<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 kitchen col-md-6 col-lg-3">
+						<div class="pbminfotech-post-content">
+							<div class="pbmit-featured-img-wrapper">
+								<div class="pbmit-featured-wrapper">
+									<img src="images/portfolio/kitchen.jpg" class="img-fluid" alt="">
+								</div>
+							</div>
+							<div class="pbminfotech-box-content">
+								<div class="pbminfotech-titlebox">
+									<div class="pbmit-port-cat">
+										<a href="#" rel="tag">Kitchen</a>
+									</div>
+									
+								</div>
+							</div>
+						</div>
+					</article>
+					<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 diningroom col-md-6 col-lg-3">
+						<div class="pbminfotech-post-content">
+							<div class="pbmit-featured-img-wrapper">
+								<div class="pbmit-featured-wrapper">
+									<img src="images/portfolio/dining room.jpg" class="img-fluid" alt="">
+								</div>
+							</div>
+							<div class="pbminfotech-box-content">
+								<div class="pbminfotech-titlebox">
+									<div class="pbmit-port-cat">
+										<a href="#" rel="tag">dining room</a>
+									</div>
+									
+								</div>
+							</div>
+						</div>
+					</article>
+					<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 bathroom col-md-6 col-lg-3">
+						<div class="pbminfotech-post-content">
+							<div class="pbmit-featured-img-wrapper">
+								<div class="pbmit-featured-wrapper">
+									<img src="images/portfolio/bathroom.webp" class="img-fluid" alt="">
+								</div>
+							</div>
+							<div class="pbminfotech-box-content">
+								<div class="pbminfotech-titlebox">
+									<div class="pbmit-port-cat">
+										<a href="#" rel="tag">Bathroom</a>
+									</div>
+									
+								</div>
+							</div>
+						</div>
+					</article>
+					<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 architecture col-md-6 col-lg-3">
+						<div class="pbminfotech-post-content">
+							<div class="pbmit-featured-img-wrapper">
+								<div class="pbmit-featured-wrapper">
+									<img src="images/portfolio/home office.jpg" class="img-fluid" alt="">
+								</div>
+							</div>
+							<div class="pbminfotech-box-content">
+								<div class="pbminfotech-titlebox">
+									<div class="pbmit-port-cat">
+										<a href="#" rel="tag">Home Office</a>
+									</div>
+								
+								</div>
+							</div>
+						</div>
+					</article>
+					<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 architecture col-md-6 col-lg-3">
+						<div class="pbminfotech-post-content">
+							<div class="pbmit-featured-img-wrapper">
+								<div class="pbmit-featured-wrapper">
+									<img src="images/portfolio/garage.webp" class="img-fluid" alt="">
+								</div>
+							</div>
+							<div class="pbminfotech-box-content">
+								<div class="pbminfotech-titlebox">
+									<div class="pbmit-port-cat">
+										<a href="#" rel="tag">Garage</a>
+									</div>
+								
+								</div>
+							</div>
+						</div>
+					</article>
+					<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 furniture col-md-6 col-lg-3">
+						<div class="pbminfotech-post-content">
+							<div class="pbmit-featured-img-wrapper">
+								<div class="pbmit-featured-wrapper">
+									<img src="images/portfolio/conference.jpg" class="img-fluid" alt="">
+								</div>
+							</div>
+							<div class="pbminfotech-box-content">
+								<div class="pbminfotech-titlebox">
+									<div class="pbmit-port-cat">
+										<a href="#" rel="tag">conference</a>
+									</div>
+									
+								</div>
+							</div>
+						</div>
+					</article>
+				</div>
+			</div>
+		</section>
+		<!-- Portfolio Sortable Col 4 End -->
+
+        </div>
+        <!-- Page Content End -->
+
+		<!-- footer -->
+		<footer style="background-color:#403226; color: white; padding: 20px 0;">
+			<div class="container">
+			  <div class="row">
+				<!-- Logo and Address -->
+				<div class="col-md-4">
+					<img src="images\flogo.png" alt="Nearlook" style="width: 220px;">
+					<p>
+					<span class="icon" id="address-icon"><i class="fas fa-map-marker-alt"></i></span>
+					Divyasabri Complex, Subban Street, Theni
+				  </p>
+				  <p>
+					<span class="icon" id="phone-icon"><i class="fas fa-phone-alt"></i></span>
+					8056080641
+				  </p>
+				  <p>
+					<span class="icon" id="email-icon"><i class="fas fa-envelope"></i></span>
+					thenook.ceo@gmail.com
+				  </p>
+				  
+				</div>
+		  
+				<!-- Links -->
+				<div class="col-md-4">
+				  <h5  style="color:white;">Our Links</h5>
+				  <ul style="list-style: none; padding: 0;">
+					<li><a href="index.html" style="color: white; text-decoration: none;">Home</a></li>
+					<li><a href="about-us.html" style="color: white; text-decoration: none;">About Us</a></li>
+					<li><a href="service.html" style="color: white; text-decoration: none;">Services</a></li>
+					<li><a href="project.html" style="color: white; text-decoration: none;">project</a></li>
+					<li><a href="contact-us.html" style="color: white; text-decoration: none;">Contact Us</a></li>
+				  </ul>
+				</div>
+		  
+				<!-- Newsletter -->
+				<div class="col-md-4 subscribe-section">
+					<h5 class="subscribe-title">Subscribe to the Newsletter!</h5>
+					<p class="subscribe-text">Get the latest news & updates</p>
+					<form class="subscribe-form">
+					  <input type="email" placeholder="Email Address" class="subscribe-input">
+					  <button type="submit" class="subscribe-button">Subscribe Now</button>
+					</form>
+					<div class="social-icons">
+					  <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
+					  <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+					  <a href="#" class="social-icon"><i class="fab fa-linkedin"></i></a>
+					  <a href="#" class="social-icon"><i class="fab fa-whatsapp"></i></a>
+					</div>
+				  </div>
+				  
+				</div>
+			  </div>
+		  
+			  <!-- Footer Bottom -->
+			  <div style="text-align: center; margin-top: 20px; border-top: 1px solid white; padding-top: 10px;">
+				<p>Copyright © 2024 Nearlook - Mart Pvt Ltd. All rights reserved.</p>
+				<p>
+				  <a href="#" style="color: orange; text-decoration: none;">Privacy Policy</a> |
+				  <a href="#" style="color: orange; text-decoration: none;">Terms & Conditions</a>
+				</p>
+			  </div>
+			</div>
+		</footer>
+		<!-- footer End -->
+
+   </div>
+   <!-- Page Wrapper End -->
+
+    <!-- Search Box Start Here -->
+	<div class="pbmit-search-overlay">
+		<div class="pbmit-icon-close">
+			<svg class="qodef-svg--close qodef-m" xmlns="http://www.w3.org/2000/svg" width="28.163" height="28.163" viewBox="0 0 26.163 26.163">
+				<rect width="36" height="1" transform="translate(0.707) rotate(45)"></rect>
+				<rect width="36" height="1" transform="translate(0 25.456) rotate(-45)"></rect>
+			</svg>
+		</div>
+		<div class="pbmit-search-outer"> 
+			<form class="pbmit-site-searchform">
+				<input type="search" class="form-control field searchform-s" name="s" placeholder="Search …">
+				<button type="submit"></button>
+			</form>
+		</div>
+	</div>
+    <!-- Search Box End Here -->
+
+   	<!-- Scroll To Top -->
+	<div class="pbmit-progress-wrap">
+		<svg class="pbmit-progress-circle svg-content" width="100%" height="100%" viewBox="-1 -1 102 102">
+			<path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98"></path>
+		</svg>	
+	</div>
+	<!-- Scroll To Top End -->
+ 
+    <!-- JS 
+      	============================================ -->
+	<!-- jQuery JS -->
+	<script data-cfasync="false" src="../cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="js/jquery.min.js"></script>
+	<!-- Popper JS -->
+	<script src="js/popper.min.js"></script>
+	<!-- Bootstrap JS -->
+	<script src="js/bootstrap.min.js"></script>
+	<!-- jquery Waypoints JS -->
+	<script src="js/jquery.waypoints.min.js"></script>
+	<!-- jquery Appear JS -->
+	<script src="js/jquery.appear.js"></script>
+	<!-- Numinate JS -->
+	<script src="js/numinate.min.js"></script>
+	<!-- Slick JS -->
+	<script src="js/swiper.min.js"></script>
+	<!-- Magnific JS -->
+	<script src="js/jquery.magnific-popup.min.js"></script>
+	<!-- Circle Progress JS -->
+	<script src="js/circle-progress.js"></script> 
+	<!-- countdown JS -->
+	<script src="js/jquery.countdown.min.js"></script> 
+	<!-- masonry JS -->
+	<script src="js/masonry.min.js"></script> 
+	<!-- AOS -->
+	<script src="js/aos.js"></script>
+	<!-- GSAP -->
+	<script src='js/gsap.js'></script>
+	<!-- Scroll Trigger -->
+	<script src='js/ScrollTrigger.js'></script>
+	<!-- Split Text -->
+	<script src='js/SplitText.js'></script>
+	<!-- Magnetic -->
+	<script src='js/magnetic.js'></script>
+	<!-- Isotope JS -->
+	<script src="js/isotope.pkgd.min.js"></script>
+	<!-- Morphext JS -->
+	<script src="js/morphext.min.js"></script>
+	<script src="js/popper.min.js"></script>
+	<!-- GSAP Animation -->
+	<script src='js/gsap-animation.js'></script>
+	<!-- Scripts JS -->
+	<script src="js/scripts.js"></script>
+
+   <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'8f473e817a1d7ea3',t:'MTczNDYwOTc1MS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='../cdn-cgi/challenge-platform/h/b/scripts/jsd/787bc399e22f/maind41d.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon='{"rayId":"8f473e817a1d7ea3","version":"2024.10.5","serverTiming":{"name":{"cfExtPri":true,"cfL4":true,"cfSpeedBrain":true,"cfCacheStatus":true}},"token":"125856bf84ab44059737e93b01aa0fef","b":1}' crossorigin="anonymous"></script>
+</body>
+
+<!-- Mirrored from xinterio-demo.pbminfotech.com/html-demo/portfolio-sortable-grid-col-4.html by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 19 Dec 2024 12:07:59 GMT -->
+</html>
