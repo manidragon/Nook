@@ -137,14 +137,11 @@
 						<div class="pbmit-right-box d-flex align-items-center">
 						
 							<div class="pbmit-button-box-second" >
-								<a class="pbmit-btn" href="#">
-									<span class="pbmit-button-content-wrapper" >
-										<button type="button" class="pbmit-button-text" data-toggle="modal" data-target="#exampleModal">
-											Book Consult
-										  </button>
-									</span>
-								</a>
-								
+																	<a class="pbmit-btn" href="#">
+										<span class="pbmit-button-content-wrapper" >
+											<button type="button" class="pbmit-button-text" data-toggle="modal" data-target="#exampleModal">Book Consult</button>
+										</span>
+									</a>								
 							</div>
 						</div>
 					</div>
@@ -164,37 +161,34 @@
 	  </button>
 	</div>
 	<div class="modal-body">
-		<form action="https://api.web3forms.com/submit" method="POST">
-			<input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE">
-
-			<div class="row">
-				
-				<div class="col-md-6">
-					<input type="text" class="form-control" placeholder="Your Name *" name="name" required>
+		<form id="consultForm" onsubmit="submitConsultForm(event)">
+				<input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE">
+				<input type="hidden" name="subject" value="New Consultation Booking - The Nook Interiors">
+				<div class="row">
+					<div class="col-md-6">
+						<input type="text" id="cf_name" class="form-control" placeholder="Your Name *" name="name" required>
+					</div>
+					<div class="col-md-6">
+						<input type="tel" id="cf_phone" class="form-control" placeholder="Your Phone *" name="phone" required>
+					</div>
+					<div class="col-md-6">
+						<input type="email" id="cf_email" class="form-control" placeholder="Your Email *" name="email" required>
+					</div>
+					<div class="col-md-6">
+						<input type="text" id="cf_subject" class="form-control" placeholder="Subject" name="subject_field" required>
+					</div>
+					<div class="col-md-12">
+						<textarea id="cf_message" name="message" cols="40" rows="6" class="form-control" placeholder="Message" required></textarea>
+					</div>
+					<div class="col-md-12" style="margin-top:10px;">
+						<button type="submit" class="pbmit-btn pbmit-btn-outline">
+							<span class="pbmit-button-content-wrapper">
+								<span class="pbmit-button-text">Send via WhatsApp</span>
+							</span>
+						</button>
+					</div>
 				</div>
-				<div class="col-md-6">
-					<input type="email" class="form-control" placeholder="Your Name *" name="email" required>
-				</div>
-				<div class="col-md-6">
-					<input type="tel" class="form-control" placeholder="Your Phone *" name="phone" required>
-				</div>
-				<div class="col-md-6">
-					<input type="text" class="form-control" placeholder="Subject" name="subject" required>
-				</div>
-				<div class="col-md-12">
-					<textarea name="message" cols="40" rows="10" class="form-control" placeholder="Message" required></textarea>
-				</div>
-				
-				<div class="col-md-12">
-					<button class="pbmit-btn pbmit-btn-outline">
-						<i class="form-btn-loader fa fa-circle-o-notch fa-spin fa-fw margin-bottom d-none"></i>
-						<span class="pbmit-button-content-wrapper">
-							<span class="pbmit-button-text">Submit Now</span>
-						</span>
-					</button>
-				</div>
-			</div>
-		</form> 
+			</form> 
 	</div>
 	
   </div>
@@ -611,83 +605,81 @@
 		<!-- Contact Us Content End -->
       
 	<!-- footer -->
-	<footer style="background-color:#403226; color: white; padding: 20px 0;">
-		<div class="container">
-		  <div class="row">
-			<!-- Logo and Address -->
-			<div class="col-md-4">
-				<div class="site-branding">
-					<h1 class="site-title">
-						<a href="index.html">
-							<img src="images\flogo.png" alt="Nearlook" style="width: 220px;">
-						</a>
-					</h1>
-					<div class="pbmit-sticky-corner  pbmit-top-right-corner">
-						<svg width="20" height="20" viewBox="0 0 20 20" fill="" xmlns="http://www.w3.org/2000/svg">
-							   <path d="M20 20V0C20 16 16 20 0 20H20Z" fill="red"></path>
-						</svg>
+		<footer style="background-color:#403226; color: white; padding: 20px 0;">
+			<div class="container">
+			  <div class="row">
+				<!-- Logo and Address -->
+				<div class="col-md-4">
+					<div class="site-branding">
+						<h1 class="site-title">
+							<a href="index.html">
+								<img src="images\flogo.png" alt="Nearlook" style="width: 220px;">
+							</a>
+						</h1>
+						<div class="pbmit-sticky-corner  pbmit-top-right-corner">
+							<svg width="20" height="20" viewBox="0 0 20 20" fill="" xmlns="http://www.w3.org/2000/svg">
+								   <path d="M20 20V0C20 16 16 20 0 20H20Z" fill="red"></path>
+							</svg>
+						</div>
+						<div class="pbmit-sticky-corner pbmit-bottom-left-corner">
+							<svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+								   <path d="M20 20V0C20 12 12 20 0 20H20Z" fill="red"></path>
+							</svg>
+						</div>
+					</div>				  <p>
+					<span class="icon" id="address-icon"><i class="fas fa-map-marker-alt"></i></span>
+					Divyasabri Complex, Subban Street, Theni
+				  </p>
+				  <p>
+					<span class="icon" id="phone-icon"><i class="fas fa-phone-alt"></i></span>
+					8056080641
+				  </p>
+				  <p>
+					<span class="icon" id="email-icon"><i class="fas fa-envelope"></i></span>
+					thenook.ceo@gmail.com
+				  </p>
+				  
+				</div>
+		  
+				<!-- Links -->
+				<div class="col-md-4 links">
+				  <h5 style="color:white;">Our Links</h5>
+				  <ul style="list-style: none; padding: 0;">
+					<li><a href="index.html" style="color: white; text-decoration: none;">Home</a></li>
+					<li><a href="about-us.html" style="color: white; text-decoration: none;">About Us</a></li>
+					<li><a href="service.html" style="color: white; text-decoration: none;">Services</a></li>
+					<li><a href="project.html" style="color: white; text-decoration: none;">project</a></li>
+					<li><a href="contact-us.html" style="color: white; text-decoration: none;">Contact Us</a></li>
+				  </ul>
+				</div>
+		  
+				<!-- Newsletter -->
+				<div class="col-md-4 subscribe-section">
+					<h5 class="subscribe-title">Get Your Quotes Today</h5>
+					<form class="subscribe-form">
+					  <button type="button" class="subscribe-button" data-toggle="modal" data-target="#exampleModal">Apply Now</button>
+					</form>
+					<div class="social-icons">
+					  <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
+					  <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+					  <a href="#" class="social-icon"><i class="fab fa-linkedin"></i></a>
+					  <a href="#" class="social-icon"><i class="fab fa-whatsapp"></i></a>
 					</div>
-					<div class="pbmit-sticky-corner pbmit-bottom-left-corner">
-						<svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-							   <path d="M20 20V0C20 12 12 20 0 20H20Z" fill="red"></path>
-						</svg>
-					</div>
-				</div>			  <p>
-				<span class="icon" id="address-icon"><i class="fas fa-map-marker-alt"></i></span>
-				Divyasabri Complex, Subban Street, Theni
-			  </p>
-			  <p>
-				<span class="icon" id="phone-icon"><i class="fas fa-phone-alt"></i></span>
-				8056080641
-			  </p>
-			  <p>
-				<span class="icon" id="email-icon"><i class="fas fa-envelope"></i></span>
-				thenook.ceo@gmail.com
-			  </p>
-			  
-			</div>
-	  
-			<!-- Links -->
-			<div class="col-md-4">
-			  <h5 s>Our Links</h5>
-			  <ul style="list-style: none; padding: 0;">
-				<li><a href="index.html" style="color: white; text-decoration: none;">Home</a></li>
-				<li><a href="about-us.html" style="color: white; text-decoration: none;">About Us</a></li>
-				<li><a href="service.html" style="color: white; text-decoration: none;">Services</a></li>
-				<li><a href="project.html" style="color: white; text-decoration: none;">project</a></li>
-				<li><a href="contact-us.html" style="color: white; text-decoration: none;">Contact Us</a></li>
-			  </ul>
-			</div>
-	  
-			<!-- Newsletter -->
-			<div class="col-md-4 subscribe-section">
-				<h5 class="subscribe-title">Subscribe to the Newsletter!</h5>
-				<p class="subscribe-text">Get the latest news & updates</p>
-				<form class="subscribe-form">
-				  <input type="email" placeholder="Email Address" class="subscribe-input">
-				  <button type="submit" class="subscribe-button">Subscribe Now</button>
-				</form>
-				<div class="social-icons">
-				  <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
-				  <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
-				  <a href="#" class="social-icon"><i class="fab fa-linkedin"></i></a>
-				  <a href="#" class="social-icon"><i class="fab fa-whatsapp"></i></a>
+				  </div>
+				  
 				</div>
 			  </div>
-			  
+		  
+			  <!-- Footer Bottom -->
+			  <div style="text-align: center; margin-top: 20px; border-top: 1px solid white; padding-top: 10px;">
+				<p>Copyright © 2026 Nearlook - Mart Pvt Ltd. All rights reserved.</p>
+				<p>
+					<a href="privacy_policy.html" style="color: orange; text-decoration: none;">Privacy Policy</a> |
+					<a href="terms_of_service.html" style="color: orange; text-decoration: none;">Terms & Conditions</a>
+				</p>
+			  </div>
 			</div>
-		  </div>
-	  
-		  <!-- Footer Bottom -->
-		  <div style="text-align: center; margin-top: 20px; border-top: 1px solid white; padding-top: 10px;">
-			<p>Copyright © 2024 Nearlook - Mart Pvt Ltd. All rights reserved.</p>
-			<p>
-				<a href="privacy_policy.html" style="color: orange; text-decoration: none;">Privacy Policy</a> |
-				<a href="terms_of_service.html" style="color: orange; text-decoration: none;">Terms & Conditions</a>
-			</p>
-		  </div>
-		</div>
-	</footer>
+		</footer>
 	<!-- footer End -->
 
    	</div>
@@ -764,6 +756,38 @@
 	<script src="js/scripts.js"></script>
       
    <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'8f473eb1bcb07f65',t:'MTczNDYwOTc1OS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='../cdn-cgi/challenge-platform/h/b/scripts/jsd/787bc399e22f/maind41d.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon='{"rayId":"8f473eb1bcb07f65","version":"2024.10.5","serverTiming":{"name":{"cfExtPri":true,"cfL4":true,"cfSpeedBrain":true,"cfCacheStatus":true}},"token":"125856bf84ab44059737e93b01aa0fef","b":1}' crossorigin="anonymous"></script>
+<script>
+function submitConsultForm(e) {
+    e.preventDefault();
+    var name    = document.getElementById("cf_name").value.trim();
+    var phone   = document.getElementById("cf_phone").value.trim();
+    var email   = document.getElementById("cf_email").value.trim();
+    var subject = document.getElementById("cf_subject").value.trim();
+    var message = document.getElementById("cf_message").value.trim();
+
+    // Send to Web3Forms
+    var formData = new FormData();
+    formData.append("access_key", "YOUR_ACCESS_KEY_HERE");
+    formData.append("subject", "New Consultation Booking - The Nook Interiors");
+    formData.append("name", name);
+    formData.append("phone", phone);
+    formData.append("email", email);
+    formData.append("subject_field", subject);
+    formData.append("message", message);
+    fetch("https://api.web3forms.com/submit", { method: "POST", body: formData });
+
+    // Open WhatsApp with the enquiry details
+    var wa = "New Booking Enquiry%0A%0A"
+           + "Name: " + encodeURIComponent(name) + "%0A"
+           + "Phone: " + encodeURIComponent(phone) + "%0A"
+           + "Email: " + encodeURIComponent(email) + "%0A"
+           + "Subject: " + encodeURIComponent(subject) + "%0A"
+           + "Message: " + encodeURIComponent(message);
+    window.open("https://wa.me/918056080641?text=" + wa, "_blank");
+
+    document.getElementById("consultForm").reset();
+}
+</script>
 </body>
 
 <!-- Mirrored from xinterio-demo.pbminfotech.com/html-demo/contact-us.html by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 19 Dec 2024 12:08:26 GMT -->

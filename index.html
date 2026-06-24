@@ -541,14 +541,11 @@ transform: scale(1.05); /* Optional: Slight zoom effect on hover */
 							
 							<div class="pbmit-right-box d-flex align-items-center">
 								<div class="pbmit-button-box-second">
-									<a class="pbmit-btn" href="#">
-										<span class="pbmit-button-content-wrapper">
-											<button type="button" class="pbmit-button-text" data-toggle="modal" data-target="#exampleModal">
-												Book Consult
-											</button>
+																		<a class="pbmit-btn" href="#">
+										<span class="pbmit-button-content-wrapper" >
+											<button type="button" class="pbmit-button-text" data-toggle="modal" data-target="#exampleModal">Book Consult</button>
 										</span>
-									</a>
-								</div>
+									</a>								</div>
 							</div>
 							
 						</div>
@@ -573,7 +570,7 @@ transform: scale(1.05); /* Optional: Slight zoom effect on hover */
 												<div class="pbmit-button transform-bottom-1 transform-delay-3">
 													<a class="pbmit-btn pbmit-btn-outline" href="contact-us.html">
 														<span class="pbmit-button-content-wrapper">
-															<span class="pbmit-button-text">Appeal To</span>
+															<span class="pbmit-button-text">Form</span>
 														</span>
 													</a>
 												</div>
@@ -663,37 +660,32 @@ transform: scale(1.05); /* Optional: Slight zoom effect on hover */
 		  </button>
 		</div>
 		<div class="modal-body">
-			<form action="https://api.web3forms.com/submit" method="POST">
+			<form id="consultForm" onsubmit="submitConsultForm(event)">
 				<input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE">
-
+				<input type="hidden" name="subject" value="New Consultation Booking - The Nook Interiors">
 				<div class="row">
-					
 					<div class="col-md-6">
-						<input type="text" class="form-control" placeholder="Your Name *" name="name" required>
+						<input type="text" id="cf_name" class="form-control" placeholder="Your Name *" name="name" required>
 					</div>
 					<div class="col-md-6">
-						<input type="tel" class="form-control" placeholder="Your Phone *" name="phone" required>
+						<input type="tel" id="cf_phone" class="form-control" placeholder="Your Phone *" name="phone" required>
 					</div>
 					<div class="col-md-6">
-						<input type="email" class="form-control" placeholder="Your Email *" name="email" required>
+						<input type="email" id="cf_email" class="form-control" placeholder="Your Email *" name="email" required>
 					</div>
-					
 					<div class="col-md-6">
-						<input type="text" class="form-control" placeholder="Subject" name="subject" required>
+						<input type="text" id="cf_subject" class="form-control" placeholder="Subject" name="subject_field" required>
 					</div>
 					<div class="col-md-12">
-						<textarea name="message" cols="40" rows="10" class="form-control" placeholder="Message" required></textarea>
+						<textarea id="cf_message" name="message" cols="40" rows="6" class="form-control" placeholder="Message" required></textarea>
 					</div>
-					
-					<div class="col-md-12">
-						<button class="pbmit-btn pbmit-btn-outline">
-							<i class="form-btn-loader fa fa-circle-o-notch fa-spin fa-fw margin-bottom d-none"></i>
+					<div class="col-md-12" style="margin-top:10px;">
+						<button type="submit" class="pbmit-btn pbmit-btn-outline">
 							<span class="pbmit-button-content-wrapper">
-								<span class="pbmit-button-text">Submit Now</span>
+								<span class="pbmit-button-text">Send via WhatsApp</span>
 							</span>
 						</button>
 					</div>
-					<div class="col-md-12 col-lg-12 message-status"></div>
 				</div>
 			</form>
 		</div>
@@ -719,7 +711,7 @@ transform: scale(1.05); /* Optional: Slight zoom effect on hover */
 												</div>
 											</div>
 											<div class="pbmit-ihbox-contents">
-												<h2 class="pbmit-element-title">Best Awarded <br>Company </h2>
+												<h2 class="pbmit-element-title">Most Trusted Company <br>Company </h2>
 											</div>
 											<div class="pbmit-sticky-corner  pbmit-bottom-left-corner">
 												<svg width="30" height="30" viewBox="0 0 30 30" xmlns="http://www.w3.org/2000/svg">
@@ -829,7 +821,7 @@ transform: scale(1.05); /* Optional: Slight zoom effect on hover */
 								<div class="pbmit-ihbox pbmit-ihbox-style-5 pt-5">
 									<div class="pbmit-ihbox-box d-flex align-items-center">
 										<div class="pbmit-content-wrapper">
-											<h2 class="pbmit-element-title">G.ARAVIND KUMAR</h2>
+											<h2 class="pbmit-element-title">G.ARAVIND KUMAR GOVINDARAJ</h2>
 											<div class="pbmit-heading-desc">Founder</div>
 										</div>
 										
@@ -858,7 +850,7 @@ transform: scale(1.05); /* Optional: Slight zoom effect on hover */
 										</div>
 										<h4 class="pbmit-fid-inner">
 											<span class="pbmit-fid-before"></span>
-											<span class="pbmit-number-rotate numinate" data-appear-animation="animateDigits" data-from="0" data-to="327" data-interval="1" data-before="" data-before-style="" data-after="" data-after-style="">327</span>
+											<span class="pbmit-number-rotate numinate" data-appear-animation="animateDigits" data-from="0" data-to="200" data-interval="1" data-before="" data-before-style="" data-after="" data-after-style="">200</span>
 											<span class="pbmit-fid"><sup>+</sup></span>
 										</h4>
 									</div>
@@ -877,8 +869,7 @@ transform: scale(1.05); /* Optional: Slight zoom effect on hover */
 										</div>
 										<h4 class="pbmit-fid-inner">
 											<span class="pbmit-fid-before"></span>
-											<span class="pbmit-number-rotate numinate" data-appear-animation="animateDigits" data-from="0" data-to="35" data-interval="1" data-before="" data-before-style="" data-after="" data-after-style="">35</span>
-											<span class="pbmit-fid"><sup>+</sup></span>
+											<span class="pbmit-number-rotate numinate" data-appear-animation="animateDigits" data-from="0" data-to="10" data-interval="1" data-before="" data-before-style="" data-after="" data-after-style="">10</span>
 										</h4>
 									</div>
 								</div>
@@ -896,7 +887,7 @@ transform: scale(1.05); /* Optional: Slight zoom effect on hover */
 										</div>
 										<h4 class="pbmit-fid-inner">
 											<span class="pbmit-fid-before"></span>
-											<span class="pbmit-number-rotate numinate" data-appear-animation="animateDigits" data-from="0" data-to="327" data-interval="1" data-before="" data-before-style="" data-after="" data-after-style="">327</span>
+											<span class="pbmit-number-rotate numinate" data-appear-animation="animateDigits" data-from="0" data-to="60" data-interval="1" data-before="" data-before-style="" data-after="" data-after-style="">60</span>
 											<span class="pbmit-fid"><sup>+</sup></span>
 										</h4>
 									</div>
@@ -911,11 +902,11 @@ transform: scale(1.05); /* Optional: Slight zoom effect on hover */
 											<div class="pbmit-sbox-icon-wrapper pbmit-icon-type-icon">
 												<i class="pbmit-xinterio-icon pbmit-xinterio-icon-conversation"></i>
 											</div>
-											<span class="pbmit-fid-title">Staff  members</span>
+											<span class="pbmit-fid-title">Staff members</span>
 										</div>
 										<h4 class="pbmit-fid-inner">
 											<span class="pbmit-fid-before"></span>
-											<span class="pbmit-number-rotate numinate" data-appear-animation="animateDigits" data-from="0" data-to="172" data-interval="1" data-before="" data-before-style="" data-after="" data-after-style="">172</span>
+											<span class="pbmit-number-rotate numinate" data-appear-animation="animateDigits" data-from="0" data-to="50" data-interval="1" data-before="" data-before-style="" data-after="" data-after-style="">50</span>
 											<span class="pbmit-fid"><sup>+</sup></span>
 										</h4>
 									</div>
@@ -1178,11 +1169,14 @@ transform: scale(1.05); /* Optional: Slight zoom effect on hover */
 							
 									<ul class="pbmit-sortable-list-ul">
 										<li><a href="#" class="pbmit-sortable-link pbmit-selected " data-sortby="*" style="margin-left:40px;">All</a></li>
-										<li><a href="#" class="pbmit-sortable-link " data-sortby="architecture" style="margin-left:20px;">Architecture</a></li>
+										<li><a href="#" class="pbmit-sortable-link " data-sortby="elevation" style="margin-left:0px;">Elevation</a></li>
 										<li><a href="#" class="pbmit-sortable-link " data-sortby="bedroom" style="margin-left:20px;">Bedroom</a></li>
-										<li><a href="#" class="pbmit-sortable-link" data-sortby="diningroom" style="margin-left:20px;">Dining</a></li>
-										<li><a href="#" class="pbmit-sortable-link" data-sortby="kitchen" style="margin-left:20px;">Kitchen</a></li>
-										<li><a href="#" class="pbmit-sortable-link" data-sortby="bathroom" style="margin-left:0px;">Bathroom</a></li>
+										<li><a href="#" class="pbmit-sortable-link " data-sortby="living" style="margin-left:20px;">Living</a></li>
+										<li><a href="#" class="pbmit-sortable-link " data-sortby="kitchen" style="margin-left:20px;">Kitchen</a></li>
+										<li><a href="#" class="pbmit-sortable-link " data-sortby="bathroom" style="margin-left:20px;">Bathroom</a></li>
+										<li><a href="#" class="pbmit-sortable-link " data-sortby="dining" style="margin-left:20px;">Dining</a></li>
+										<li><a href="#" class="pbmit-sortable-link " data-sortby="office" style="margin-left:20px;">Office</a></li>
+										<li><a href="#" class="pbmit-sortable-link " data-sortby="pooja" style="margin-left:20px;">Pooja</a></li>
 									</ul>
 								
 							</div>
@@ -1190,19 +1184,130 @@ transform: scale(1.05); /* Optional: Slight zoom effect on hover */
 						</div>
 					</div>
 					<div class="pbmit-element-posts-wrapper row multi-columns-row">
-						<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 bedroom col-md-6 col-lg-3">
+						<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 elevation col-md-6 col-lg-3">
 							<div class="pbminfotech-post-content">
 								<div class="pbmit-featured-img-wrapper">
 									<div class="pbmit-featured-wrapper">
-										<img src="images/portfolio/living room.jpg" class="img-fluid" alt="">
+										<img src="images/NOOK_PICTURES/ELEVATION/akil elevation.jpg" class="img-fluid" alt="Elevation">
 									</div>
 								</div>
 								<div class="pbminfotech-box-content">
 									<div class="pbminfotech-titlebox">
 										<div class="pbmit-port-cat">
-											<a href="#" rel="tag">Living Room</a>
+											<a href="#" rel="tag">Elevation</a>
 										</div>
-										
+									</div>
+								</div>
+							</div>
+						</article>
+						<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 elevation col-md-6 col-lg-3">
+							<div class="pbminfotech-post-content">
+								<div class="pbmit-featured-img-wrapper">
+									<div class="pbmit-featured-wrapper">
+										<img src="images/NOOK_PICTURES/ELEVATION/cr fin v2.jpg" class="img-fluid" alt="Elevation">
+									</div>
+								</div>
+								<div class="pbminfotech-box-content">
+									<div class="pbminfotech-titlebox">
+										<div class="pbmit-port-cat">
+											<a href="#" rel="tag">Elevation</a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</article>
+						<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 elevation col-md-6 col-lg-3">
+							<div class="pbminfotech-post-content">
+								<div class="pbmit-featured-img-wrapper">
+									<div class="pbmit-featured-wrapper">
+										<img src="images/NOOK_PICTURES/ELEVATION/ele-2 suresh.jpg" class="img-fluid" alt="Elevation">
+									</div>
+								</div>
+								<div class="pbminfotech-box-content">
+									<div class="pbminfotech-titlebox">
+										<div class="pbmit-port-cat">
+											<a href="#" rel="tag">Elevation</a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</article>
+						<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 elevation col-md-6 col-lg-3">
+							<div class="pbminfotech-post-content">
+								<div class="pbmit-featured-img-wrapper">
+									<div class="pbmit-featured-wrapper">
+										<img src="images/NOOK_PICTURES/ELEVATION/elevation-1 suresh.jpg" class="img-fluid" alt="Elevation">
+									</div>
+								</div>
+								<div class="pbminfotech-box-content">
+									<div class="pbminfotech-titlebox">
+										<div class="pbmit-port-cat">
+											<a href="#" rel="tag">Elevation</a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</article>
+						<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 elevation col-md-6 col-lg-3">
+							<div class="pbminfotech-post-content">
+								<div class="pbmit-featured-img-wrapper">
+									<div class="pbmit-featured-wrapper">
+										<img src="images/NOOK_PICTURES/ELEVATION/elevation.jpg" class="img-fluid" alt="Elevation">
+									</div>
+								</div>
+								<div class="pbminfotech-box-content">
+									<div class="pbminfotech-titlebox">
+										<div class="pbmit-port-cat">
+											<a href="#" rel="tag">Elevation</a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</article>
+						<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 elevation col-md-6 col-lg-3">
+							<div class="pbminfotech-post-content">
+								<div class="pbmit-featured-img-wrapper">
+									<div class="pbmit-featured-wrapper">
+										<img src="images/NOOK_PICTURES/ELEVATION/elevation.png" class="img-fluid" alt="Elevation">
+									</div>
+								</div>
+								<div class="pbminfotech-box-content">
+									<div class="pbminfotech-titlebox">
+										<div class="pbmit-port-cat">
+											<a href="#" rel="tag">Elevation</a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</article>
+						<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 elevation col-md-6 col-lg-3">
+							<div class="pbminfotech-post-content">
+								<div class="pbmit-featured-img-wrapper">
+									<div class="pbmit-featured-wrapper">
+										<img src="images/NOOK_PICTURES/ELEVATION/v1 feb14.jpg" class="img-fluid" alt="Elevation">
+									</div>
+								</div>
+								<div class="pbminfotech-box-content">
+									<div class="pbminfotech-titlebox">
+										<div class="pbmit-port-cat">
+											<a href="#" rel="tag">Elevation</a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</article>
+						<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 elevation col-md-6 col-lg-3">
+							<div class="pbminfotech-post-content">
+								<div class="pbmit-featured-img-wrapper">
+									<div class="pbmit-featured-wrapper">
+										<img src="images/NOOK_PICTURES/ELEVATION/VSHR-NOV-PROJECT-46  FRONT  SIDE ROAD VIEW-1.png" class="img-fluid" alt="Elevation">
+									</div>
+								</div>
+								<div class="pbminfotech-box-content">
+									<div class="pbminfotech-titlebox">
+										<div class="pbmit-port-cat">
+											<a href="#" rel="tag">Elevation</a>
+										</div>
 									</div>
 								</div>
 							</div>
@@ -1211,15 +1316,334 @@ transform: scale(1.05); /* Optional: Slight zoom effect on hover */
 							<div class="pbminfotech-post-content">
 								<div class="pbmit-featured-img-wrapper">
 									<div class="pbmit-featured-wrapper">
-										<img src="images/portfolio/master bedroom.jpg" class="img-fluid" alt="">
+										<img src="images/NOOK_PICTURES/BEDROOM/Scene 1-1.png" class="img-fluid" alt="Bedroom">
 									</div>
 								</div>
 								<div class="pbminfotech-box-content">
 									<div class="pbminfotech-titlebox">
-										<div class="pbmit-port-cat ">
+										<div class="pbmit-port-cat">
 											<a href="#" rel="tag">Bedroom</a>
 										</div>
-									
+									</div>
+								</div>
+							</div>
+						</article>
+						<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 bedroom col-md-6 col-lg-3">
+							<div class="pbminfotech-post-content">
+								<div class="pbmit-featured-img-wrapper">
+									<div class="pbmit-featured-wrapper">
+										<img src="images/NOOK_PICTURES/BEDROOM/Scene 1.png" class="img-fluid" alt="Bedroom">
+									</div>
+								</div>
+								<div class="pbminfotech-box-content">
+									<div class="pbminfotech-titlebox">
+										<div class="pbmit-port-cat">
+											<a href="#" rel="tag">Bedroom</a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</article>
+						<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 bedroom col-md-6 col-lg-3">
+							<div class="pbminfotech-post-content">
+								<div class="pbmit-featured-img-wrapper">
+									<div class="pbmit-featured-wrapper">
+										<img src="images/NOOK_PICTURES/BEDROOM/Scene 1_2.png" class="img-fluid" alt="Bedroom">
+									</div>
+								</div>
+								<div class="pbminfotech-box-content">
+									<div class="pbminfotech-titlebox">
+										<div class="pbmit-port-cat">
+											<a href="#" rel="tag">Bedroom</a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</article>
+						<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 bedroom col-md-6 col-lg-3">
+							<div class="pbminfotech-post-content">
+								<div class="pbmit-featured-img-wrapper">
+									<div class="pbmit-featured-wrapper">
+										<img src="images/NOOK_PICTURES/BEDROOM/Scene 2.png" class="img-fluid" alt="Bedroom">
+									</div>
+								</div>
+								<div class="pbminfotech-box-content">
+									<div class="pbminfotech-titlebox">
+										<div class="pbmit-port-cat">
+											<a href="#" rel="tag">Bedroom</a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</article>
+						<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 bedroom col-md-6 col-lg-3">
+							<div class="pbminfotech-post-content">
+								<div class="pbmit-featured-img-wrapper">
+									<div class="pbmit-featured-wrapper">
+										<img src="images/NOOK_PICTURES/BEDROOM/Scene 2_2.png" class="img-fluid" alt="Bedroom">
+									</div>
+								</div>
+								<div class="pbminfotech-box-content">
+									<div class="pbminfotech-titlebox">
+										<div class="pbmit-port-cat">
+											<a href="#" rel="tag">Bedroom</a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</article>
+						<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 bedroom col-md-6 col-lg-3">
+							<div class="pbminfotech-post-content">
+								<div class="pbmit-featured-img-wrapper">
+									<div class="pbmit-featured-wrapper">
+										<img src="images/NOOK_PICTURES/BEDROOM/Scene 3-1.png" class="img-fluid" alt="Bedroom">
+									</div>
+								</div>
+								<div class="pbminfotech-box-content">
+									<div class="pbminfotech-titlebox">
+										<div class="pbmit-port-cat">
+											<a href="#" rel="tag">Bedroom</a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</article>
+						<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 bedroom col-md-6 col-lg-3">
+							<div class="pbminfotech-post-content">
+								<div class="pbmit-featured-img-wrapper">
+									<div class="pbmit-featured-wrapper">
+										<img src="images/NOOK_PICTURES/BEDROOM/Scene 3_2.png" class="img-fluid" alt="Bedroom">
+									</div>
+								</div>
+								<div class="pbminfotech-box-content">
+									<div class="pbminfotech-titlebox">
+										<div class="pbmit-port-cat">
+											<a href="#" rel="tag">Bedroom</a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</article>
+						<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 bedroom col-md-6 col-lg-3">
+							<div class="pbminfotech-post-content">
+								<div class="pbmit-featured-img-wrapper">
+									<div class="pbmit-featured-wrapper">
+										<img src="images/NOOK_PICTURES/BEDROOM/Scene 4.png" class="img-fluid" alt="Bedroom">
+									</div>
+								</div>
+								<div class="pbminfotech-box-content">
+									<div class="pbminfotech-titlebox">
+										<div class="pbmit-port-cat">
+											<a href="#" rel="tag">Bedroom</a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</article>
+						<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 bedroom col-md-6 col-lg-3">
+							<div class="pbminfotech-post-content">
+								<div class="pbmit-featured-img-wrapper">
+									<div class="pbmit-featured-wrapper">
+										<img src="images/NOOK_PICTURES/BEDROOM/Scene 4_2.png" class="img-fluid" alt="Bedroom">
+									</div>
+								</div>
+								<div class="pbminfotech-box-content">
+									<div class="pbminfotech-titlebox">
+										<div class="pbmit-port-cat">
+											<a href="#" rel="tag">Bedroom</a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</article>
+						<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 bedroom col-md-6 col-lg-3">
+							<div class="pbminfotech-post-content">
+								<div class="pbmit-featured-img-wrapper">
+									<div class="pbmit-featured-wrapper">
+										<img src="images/NOOK_PICTURES/BEDROOM/Scene 6_2.png" class="img-fluid" alt="Bedroom">
+									</div>
+								</div>
+								<div class="pbminfotech-box-content">
+									<div class="pbminfotech-titlebox">
+										<div class="pbmit-port-cat">
+											<a href="#" rel="tag">Bedroom</a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</article>
+						<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 bedroom col-md-6 col-lg-3">
+							<div class="pbminfotech-post-content">
+								<div class="pbmit-featured-img-wrapper">
+									<div class="pbmit-featured-wrapper">
+										<img src="images/NOOK_PICTURES/BEDROOM/Scene 7_2.png" class="img-fluid" alt="Bedroom">
+									</div>
+								</div>
+								<div class="pbminfotech-box-content">
+									<div class="pbminfotech-titlebox">
+										<div class="pbmit-port-cat">
+											<a href="#" rel="tag">Bedroom</a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</article>
+						<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 living col-md-6 col-lg-3">
+							<div class="pbminfotech-post-content">
+								<div class="pbmit-featured-img-wrapper">
+									<div class="pbmit-featured-wrapper">
+										<img src="images/NOOK_PICTURES/LIVING/Scene 1_1.png" class="img-fluid" alt="Living">
+									</div>
+								</div>
+								<div class="pbminfotech-box-content">
+									<div class="pbminfotech-titlebox">
+										<div class="pbmit-port-cat">
+											<a href="#" rel="tag">Living</a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</article>
+						<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 living col-md-6 col-lg-3">
+							<div class="pbminfotech-post-content">
+								<div class="pbmit-featured-img-wrapper">
+									<div class="pbmit-featured-wrapper">
+										<img src="images/NOOK_PICTURES/LIVING/Scene 1_2.png" class="img-fluid" alt="Living">
+									</div>
+								</div>
+								<div class="pbminfotech-box-content">
+									<div class="pbminfotech-titlebox">
+										<div class="pbmit-port-cat">
+											<a href="#" rel="tag">Living</a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</article>
+						<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 living col-md-6 col-lg-3">
+							<div class="pbminfotech-post-content">
+								<div class="pbmit-featured-img-wrapper">
+									<div class="pbmit-featured-wrapper">
+										<img src="images/NOOK_PICTURES/LIVING/Scene 2_1.png" class="img-fluid" alt="Living">
+									</div>
+								</div>
+								<div class="pbminfotech-box-content">
+									<div class="pbminfotech-titlebox">
+										<div class="pbmit-port-cat">
+											<a href="#" rel="tag">Living</a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</article>
+						<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 living col-md-6 col-lg-3">
+							<div class="pbminfotech-post-content">
+								<div class="pbmit-featured-img-wrapper">
+									<div class="pbmit-featured-wrapper">
+										<img src="images/NOOK_PICTURES/LIVING/Scene 2_2.png" class="img-fluid" alt="Living">
+									</div>
+								</div>
+								<div class="pbminfotech-box-content">
+									<div class="pbminfotech-titlebox">
+										<div class="pbmit-port-cat">
+											<a href="#" rel="tag">Living</a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</article>
+						<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 living col-md-6 col-lg-3">
+							<div class="pbminfotech-post-content">
+								<div class="pbmit-featured-img-wrapper">
+									<div class="pbmit-featured-wrapper">
+										<img src="images/NOOK_PICTURES/LIVING/Scene 3_1.png" class="img-fluid" alt="Living">
+									</div>
+								</div>
+								<div class="pbminfotech-box-content">
+									<div class="pbminfotech-titlebox">
+										<div class="pbmit-port-cat">
+											<a href="#" rel="tag">Living</a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</article>
+						<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 living col-md-6 col-lg-3">
+							<div class="pbminfotech-post-content">
+								<div class="pbmit-featured-img-wrapper">
+									<div class="pbmit-featured-wrapper">
+										<img src="images/NOOK_PICTURES/LIVING/Scene 3_2.png" class="img-fluid" alt="Living">
+									</div>
+								</div>
+								<div class="pbminfotech-box-content">
+									<div class="pbminfotech-titlebox">
+										<div class="pbmit-port-cat">
+											<a href="#" rel="tag">Living</a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</article>
+						<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 living col-md-6 col-lg-3">
+							<div class="pbminfotech-post-content">
+								<div class="pbmit-featured-img-wrapper">
+									<div class="pbmit-featured-wrapper">
+										<img src="images/NOOK_PICTURES/LIVING/Scene 4_1.png" class="img-fluid" alt="Living">
+									</div>
+								</div>
+								<div class="pbminfotech-box-content">
+									<div class="pbminfotech-titlebox">
+										<div class="pbmit-port-cat">
+											<a href="#" rel="tag">Living</a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</article>
+						<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 living col-md-6 col-lg-3">
+							<div class="pbminfotech-post-content">
+								<div class="pbmit-featured-img-wrapper">
+									<div class="pbmit-featured-wrapper">
+										<img src="images/NOOK_PICTURES/LIVING/Scene 4_2.png" class="img-fluid" alt="Living">
+									</div>
+								</div>
+								<div class="pbminfotech-box-content">
+									<div class="pbminfotech-titlebox">
+										<div class="pbmit-port-cat">
+											<a href="#" rel="tag">Living</a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</article>
+						<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 living col-md-6 col-lg-3">
+							<div class="pbminfotech-post-content">
+								<div class="pbmit-featured-img-wrapper">
+									<div class="pbmit-featured-wrapper">
+										<img src="images/NOOK_PICTURES/LIVING/Scene 5.png" class="img-fluid" alt="Living">
+									</div>
+								</div>
+								<div class="pbminfotech-box-content">
+									<div class="pbminfotech-titlebox">
+										<div class="pbmit-port-cat">
+											<a href="#" rel="tag">Living</a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</article>
+						<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 living col-md-6 col-lg-3">
+							<div class="pbminfotech-post-content">
+								<div class="pbmit-featured-img-wrapper">
+									<div class="pbmit-featured-wrapper">
+										<img src="images/NOOK_PICTURES/LIVING/Scene 6.png" class="img-fluid" alt="Living">
+									</div>
+								</div>
+								<div class="pbminfotech-box-content">
+									<div class="pbminfotech-titlebox">
+										<div class="pbmit-port-cat">
+											<a href="#" rel="tag">Living</a>
+										</div>
 									</div>
 								</div>
 							</div>
@@ -1228,7 +1652,7 @@ transform: scale(1.05); /* Optional: Slight zoom effect on hover */
 							<div class="pbminfotech-post-content">
 								<div class="pbmit-featured-img-wrapper">
 									<div class="pbmit-featured-wrapper">
-										<img src="images/portfolio/kitchen.jpg" class="img-fluid" alt="">
+										<img src="images/NOOK_PICTURES/KITCHEN/kitchen a.png" class="img-fluid" alt="Kitchen">
 									</div>
 								</div>
 								<div class="pbminfotech-box-content">
@@ -1236,24 +1660,70 @@ transform: scale(1.05); /* Optional: Slight zoom effect on hover */
 										<div class="pbmit-port-cat">
 											<a href="#" rel="tag">Kitchen</a>
 										</div>
-										
 									</div>
 								</div>
 							</div>
 						</article>
-						<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 diningroom col-md-6 col-lg-3">
+						<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 kitchen col-md-6 col-lg-3">
 							<div class="pbminfotech-post-content">
 								<div class="pbmit-featured-img-wrapper">
 									<div class="pbmit-featured-wrapper">
-										<img src="images/portfolio/dining room.jpg" class="img-fluid" alt="">
+										<img src="images/NOOK_PICTURES/KITCHEN/kitchen c.png" class="img-fluid" alt="Kitchen">
 									</div>
 								</div>
 								<div class="pbminfotech-box-content">
 									<div class="pbminfotech-titlebox">
 										<div class="pbmit-port-cat">
-											<a href="#" rel="tag">dining room</a>
+											<a href="#" rel="tag">Kitchen</a>
 										</div>
-										
+									</div>
+								</div>
+							</div>
+						</article>
+						<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 kitchen col-md-6 col-lg-3">
+							<div class="pbminfotech-post-content">
+								<div class="pbmit-featured-img-wrapper">
+									<div class="pbmit-featured-wrapper">
+										<img src="images/NOOK_PICTURES/KITCHEN/kitchen c_1.png" class="img-fluid" alt="Kitchen">
+									</div>
+								</div>
+								<div class="pbminfotech-box-content">
+									<div class="pbminfotech-titlebox">
+										<div class="pbmit-port-cat">
+											<a href="#" rel="tag">Kitchen</a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</article>
+						<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 kitchen col-md-6 col-lg-3">
+							<div class="pbminfotech-post-content">
+								<div class="pbmit-featured-img-wrapper">
+									<div class="pbmit-featured-wrapper">
+										<img src="images/NOOK_PICTURES/KITCHEN/Scene 10.png" class="img-fluid" alt="Kitchen">
+									</div>
+								</div>
+								<div class="pbminfotech-box-content">
+									<div class="pbminfotech-titlebox">
+										<div class="pbmit-port-cat">
+											<a href="#" rel="tag">Kitchen</a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</article>
+						<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 kitchen col-md-6 col-lg-3">
+							<div class="pbminfotech-post-content">
+								<div class="pbmit-featured-img-wrapper">
+									<div class="pbmit-featured-wrapper">
+										<img src="images/NOOK_PICTURES/KITCHEN/Scene 9.png" class="img-fluid" alt="Kitchen">
+									</div>
+								</div>
+								<div class="pbminfotech-box-content">
+									<div class="pbminfotech-titlebox">
+										<div class="pbmit-port-cat">
+											<a href="#" rel="tag">Kitchen</a>
+										</div>
 									</div>
 								</div>
 							</div>
@@ -1262,7 +1732,7 @@ transform: scale(1.05); /* Optional: Slight zoom effect on hover */
 							<div class="pbminfotech-post-content">
 								<div class="pbmit-featured-img-wrapper">
 									<div class="pbmit-featured-wrapper">
-										<img src="images/portfolio/bathroom.webp" class="img-fluid" alt="">
+										<img src="images/NOOK_PICTURES/BATHROOM/Scene 11_2.png" class="img-fluid" alt="Bathroom">
 									</div>
 								</div>
 								<div class="pbminfotech-box-content">
@@ -1270,58 +1740,342 @@ transform: scale(1.05); /* Optional: Slight zoom effect on hover */
 										<div class="pbmit-port-cat">
 											<a href="#" rel="tag">Bathroom</a>
 										</div>
-										
 									</div>
 								</div>
 							</div>
 						</article>
-						<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 architecture col-md-6 col-lg-3">
+						<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 bathroom col-md-6 col-lg-3">
 							<div class="pbminfotech-post-content">
 								<div class="pbmit-featured-img-wrapper">
 									<div class="pbmit-featured-wrapper">
-										<img src="images/portfolio/home office.jpg" class="img-fluid" alt="">
+										<img src="images/NOOK_PICTURES/BATHROOM/Scene 4-1.png" class="img-fluid" alt="Bathroom">
 									</div>
 								</div>
 								<div class="pbminfotech-box-content">
 									<div class="pbminfotech-titlebox">
 										<div class="pbmit-port-cat">
-											<a href="#" rel="tag">Home Office</a>
+											<a href="#" rel="tag">Bathroom</a>
 										</div>
-									
 									</div>
 								</div>
 							</div>
 						</article>
-						<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 architecture col-md-6 col-lg-3">
+						<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 bathroom col-md-6 col-lg-3">
 							<div class="pbminfotech-post-content">
 								<div class="pbmit-featured-img-wrapper">
 									<div class="pbmit-featured-wrapper">
-										<img src="images/portfolio/garage.webp" class="img-fluid" alt="">
+										<img src="images/NOOK_PICTURES/BATHROOM/Scene 5-1.png" class="img-fluid" alt="Bathroom">
 									</div>
 								</div>
 								<div class="pbminfotech-box-content">
 									<div class="pbminfotech-titlebox">
 										<div class="pbmit-port-cat">
-											<a href="#" rel="tag">Garage</a>
+											<a href="#" rel="tag">Bathroom</a>
 										</div>
-									
 									</div>
 								</div>
 							</div>
 						</article>
-						<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 furniture col-md-6 col-lg-3">
+						<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 bathroom col-md-6 col-lg-3">
 							<div class="pbminfotech-post-content">
 								<div class="pbmit-featured-img-wrapper">
 									<div class="pbmit-featured-wrapper">
-										<img src="images/portfolio/conference.jpg" class="img-fluid" alt="">
+										<img src="images/NOOK_PICTURES/BATHROOM/Scene 5.png" class="img-fluid" alt="Bathroom">
 									</div>
 								</div>
 								<div class="pbminfotech-box-content">
 									<div class="pbminfotech-titlebox">
 										<div class="pbmit-port-cat">
-											<a href="#" rel="tag">conference</a>
+											<a href="#" rel="tag">Bathroom</a>
 										</div>
-										
+									</div>
+								</div>
+							</div>
+						</article>
+						<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 bathroom col-md-6 col-lg-3">
+							<div class="pbminfotech-post-content">
+								<div class="pbmit-featured-img-wrapper">
+									<div class="pbmit-featured-wrapper">
+										<img src="images/NOOK_PICTURES/BATHROOM/Scene 6.2.png" class="img-fluid" alt="Bathroom">
+									</div>
+								</div>
+								<div class="pbminfotech-box-content">
+									<div class="pbminfotech-titlebox">
+										<div class="pbmit-port-cat">
+											<a href="#" rel="tag">Bathroom</a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</article>
+						<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 bathroom col-md-6 col-lg-3">
+							<div class="pbminfotech-post-content">
+								<div class="pbmit-featured-img-wrapper">
+									<div class="pbmit-featured-wrapper">
+										<img src="images/NOOK_PICTURES/BATHROOM/Scene 6.png" class="img-fluid" alt="Bathroom">
+									</div>
+								</div>
+								<div class="pbminfotech-box-content">
+									<div class="pbminfotech-titlebox">
+										<div class="pbmit-port-cat">
+											<a href="#" rel="tag">Bathroom</a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</article>
+						<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 bathroom col-md-6 col-lg-3">
+							<div class="pbminfotech-post-content">
+								<div class="pbmit-featured-img-wrapper">
+									<div class="pbmit-featured-wrapper">
+										<img src="images/NOOK_PICTURES/BATHROOM/Scene 9_2.png" class="img-fluid" alt="Bathroom">
+									</div>
+								</div>
+								<div class="pbminfotech-box-content">
+									<div class="pbminfotech-titlebox">
+										<div class="pbmit-port-cat">
+											<a href="#" rel="tag">Bathroom</a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</article>
+						<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 dining col-md-6 col-lg-3">
+							<div class="pbminfotech-post-content">
+								<div class="pbmit-featured-img-wrapper">
+									<div class="pbmit-featured-wrapper">
+										<img src="images/NOOK_PICTURES/DINING/dining 1.png" class="img-fluid" alt="Dining">
+									</div>
+								</div>
+								<div class="pbminfotech-box-content">
+									<div class="pbminfotech-titlebox">
+										<div class="pbmit-port-cat">
+											<a href="#" rel="tag">Dining</a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</article>
+						<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 dining col-md-6 col-lg-3">
+							<div class="pbminfotech-post-content">
+								<div class="pbmit-featured-img-wrapper">
+									<div class="pbmit-featured-wrapper">
+										<img src="images/NOOK_PICTURES/DINING/dining 2.png" class="img-fluid" alt="Dining">
+									</div>
+								</div>
+								<div class="pbminfotech-box-content">
+									<div class="pbminfotech-titlebox">
+										<div class="pbmit-port-cat">
+											<a href="#" rel="tag">Dining</a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</article>
+						<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 dining col-md-6 col-lg-3">
+							<div class="pbminfotech-post-content">
+								<div class="pbmit-featured-img-wrapper">
+									<div class="pbmit-featured-wrapper">
+										<img src="images/NOOK_PICTURES/DINING/Scene 15.png" class="img-fluid" alt="Dining">
+									</div>
+								</div>
+								<div class="pbminfotech-box-content">
+									<div class="pbminfotech-titlebox">
+										<div class="pbmit-port-cat">
+											<a href="#" rel="tag">Dining</a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</article>
+						<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 dining col-md-6 col-lg-3">
+							<div class="pbminfotech-post-content">
+								<div class="pbmit-featured-img-wrapper">
+									<div class="pbmit-featured-wrapper">
+										<img src="images/NOOK_PICTURES/DINING/Scene 16.png" class="img-fluid" alt="Dining">
+									</div>
+								</div>
+								<div class="pbminfotech-box-content">
+									<div class="pbminfotech-titlebox">
+										<div class="pbmit-port-cat">
+											<a href="#" rel="tag">Dining</a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</article>
+						<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 office col-md-6 col-lg-3">
+							<div class="pbminfotech-post-content">
+								<div class="pbmit-featured-img-wrapper">
+									<div class="pbmit-featured-wrapper">
+										<img src="images/NOOK_PICTURES/OFFICE/17d3f4dd-e4bd-4412-88f6-6aa57110be66.jpg" class="img-fluid" alt="Office">
+									</div>
+								</div>
+								<div class="pbminfotech-box-content">
+									<div class="pbminfotech-titlebox">
+										<div class="pbmit-port-cat">
+											<a href="#" rel="tag">Office</a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</article>
+						<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 office col-md-6 col-lg-3">
+							<div class="pbminfotech-post-content">
+								<div class="pbmit-featured-img-wrapper">
+									<div class="pbmit-featured-wrapper">
+										<img src="images/NOOK_PICTURES/OFFICE/2aa4caeb-2d63-49d2-9fa8-718014934ebe.jpg" class="img-fluid" alt="Office">
+									</div>
+								</div>
+								<div class="pbminfotech-box-content">
+									<div class="pbminfotech-titlebox">
+										<div class="pbmit-port-cat">
+											<a href="#" rel="tag">Office</a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</article>
+						<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 office col-md-6 col-lg-3">
+							<div class="pbminfotech-post-content">
+								<div class="pbmit-featured-img-wrapper">
+									<div class="pbmit-featured-wrapper">
+										<img src="images/NOOK_PICTURES/OFFICE/3968503b-e7bc-4893-b769-47220f74fa9c.jpg" class="img-fluid" alt="Office">
+									</div>
+								</div>
+								<div class="pbminfotech-box-content">
+									<div class="pbminfotech-titlebox">
+										<div class="pbmit-port-cat">
+											<a href="#" rel="tag">Office</a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</article>
+						<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 office col-md-6 col-lg-3">
+							<div class="pbminfotech-post-content">
+								<div class="pbmit-featured-img-wrapper">
+									<div class="pbmit-featured-wrapper">
+										<img src="images/NOOK_PICTURES/OFFICE/7c1aac17-9df4-4787-a9a5-cb6c4a13277a.jpg" class="img-fluid" alt="Office">
+									</div>
+								</div>
+								<div class="pbminfotech-box-content">
+									<div class="pbminfotech-titlebox">
+										<div class="pbmit-port-cat">
+											<a href="#" rel="tag">Office</a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</article>
+						<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 office col-md-6 col-lg-3">
+							<div class="pbminfotech-post-content">
+								<div class="pbmit-featured-img-wrapper">
+									<div class="pbmit-featured-wrapper">
+										<img src="images/NOOK_PICTURES/OFFICE/abe903f6-d16c-4499-93d1-f2df4b4563de.jpg" class="img-fluid" alt="Office">
+									</div>
+								</div>
+								<div class="pbminfotech-box-content">
+									<div class="pbminfotech-titlebox">
+										<div class="pbmit-port-cat">
+											<a href="#" rel="tag">Office</a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</article>
+						<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 office col-md-6 col-lg-3">
+							<div class="pbminfotech-post-content">
+								<div class="pbmit-featured-img-wrapper">
+									<div class="pbmit-featured-wrapper">
+										<img src="images/NOOK_PICTURES/OFFICE/hm room r2 v2.png" class="img-fluid" alt="Office">
+									</div>
+								</div>
+								<div class="pbminfotech-box-content">
+									<div class="pbminfotech-titlebox">
+										<div class="pbmit-port-cat">
+											<a href="#" rel="tag">Office</a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</article>
+						<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 office col-md-6 col-lg-3">
+							<div class="pbminfotech-post-content">
+								<div class="pbmit-featured-img-wrapper">
+									<div class="pbmit-featured-wrapper">
+										<img src="images/NOOK_PICTURES/OFFICE/hm room r2 v3.png" class="img-fluid" alt="Office">
+									</div>
+								</div>
+								<div class="pbminfotech-box-content">
+									<div class="pbminfotech-titlebox">
+										<div class="pbmit-port-cat">
+											<a href="#" rel="tag">Office</a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</article>
+						<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 office col-md-6 col-lg-3">
+							<div class="pbminfotech-post-content">
+								<div class="pbmit-featured-img-wrapper">
+									<div class="pbmit-featured-wrapper">
+										<img src="images/NOOK_PICTURES/OFFICE/hm room r2 v4.png" class="img-fluid" alt="Office">
+									</div>
+								</div>
+								<div class="pbminfotech-box-content">
+									<div class="pbminfotech-titlebox">
+										<div class="pbmit-port-cat">
+											<a href="#" rel="tag">Office</a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</article>
+						<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 office col-md-6 col-lg-3">
+							<div class="pbminfotech-post-content">
+								<div class="pbmit-featured-img-wrapper">
+									<div class="pbmit-featured-wrapper">
+										<img src="images/NOOK_PICTURES/OFFICE/WhatsApp Image 2024-04-17 at 19.34.53_dd911d33.jpg" class="img-fluid" alt="Office">
+									</div>
+								</div>
+								<div class="pbminfotech-box-content">
+									<div class="pbminfotech-titlebox">
+										<div class="pbmit-port-cat">
+											<a href="#" rel="tag">Office</a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</article>
+						<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 pooja col-md-6 col-lg-3">
+							<div class="pbminfotech-post-content">
+								<div class="pbmit-featured-img-wrapper">
+									<div class="pbmit-featured-wrapper">
+										<img src="images/NOOK_PICTURES/POOJA/pooja.png" class="img-fluid" alt="Pooja">
+									</div>
+								</div>
+								<div class="pbminfotech-box-content">
+									<div class="pbminfotech-titlebox">
+										<div class="pbmit-port-cat">
+											<a href="#" rel="tag">Pooja</a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</article>
+						<article class="pbmit-ele-portfolio pbmit-portfolio-style-2 pooja col-md-6 col-lg-3">
+							<div class="pbminfotech-post-content">
+								<div class="pbmit-featured-img-wrapper">
+									<div class="pbmit-featured-wrapper">
+										<img src="images/NOOK_PICTURES/POOJA/Scene 5_1.png" class="img-fluid" alt="Pooja">
+									</div>
+								</div>
+								<div class="pbminfotech-box-content">
+									<div class="pbminfotech-titlebox">
+										<div class="pbmit-port-cat">
+											<a href="#" rel="tag">Pooja</a>
+										</div>
 									</div>
 								</div>
 							</div>
@@ -1347,37 +2101,37 @@ transform: scale(1.05); /* Optional: Slight zoom effect on hover */
 					<div class="row g-4 justify-content-center d-none d-md-flex">
 						<!-- Pricing Plan 1 -->
 						<!-- Pricing Plan 1 -->
-<div class="col-md-3 pricing-box" id="pricing1">
-    <h3 class="package-title">PACKAGE I</h3>
-    <div class="pricing-header">
-        <div class="price-badge">Ground Floor<br>Rs. 2300 / Sq.Ft</div>
-        <div class="price-badge">First Floor<br>Rs. 2100 / Sq.Ft</div>
-    </div>
-    <ul class="pricing-details">
-		<li>BASEMENT HEIGHT 5 FEET</li>
-		<li>FIRST QUALITY CHAMBER BRICKS</li>
-		<li>BRANDED TMT STEELS</li>
-		<li>2% x 2% VITRIFIED TILES</li>
-		<li>MAIN DOOR TEAKWOOD</li>
-    </ul>
-    <!-- Extra items for Read More functionality -->
-    <div class="extra-items" style="display: none;">
-		<p>OTHER DOORS & WINDOWS<br> KONGU WITH ENAMEL PAINT</p>
-		<p>FINOLEX WIRES</p>
-		<p>INVERTER WIRING</p>
-		<p>BRANDED SWITCHES</p>
-		<p>GRANITE COOKING PLATFORM</p>
-		<p>BRANDED CLOSET WITH FLOOR<br> MOUNTED</p>
-		<p>WALL MIXER</p>
-		<p>SINK WITH STAINLESS STEEL</p>
-		<p>WALL PUTTY FOR INTERIORS</p>
-		<p>WALL ONLY</p>
-		<p>INTERIOR & EXTERIOR EMULSION<br> PAINT - IV GRADE PAINT</p>
+					<div class="col-md-3 pricing-box" id="pricing1">
+						<h3 class="package-title">PACKAGE I</h3>
+						<div class="pricing-header">
+							<div class="price-badge">Ground Floor<br>Rs. 2300 / Sq.Ft</div>
+							<div class="price-badge">First Floor<br>Rs. 2100 / Sq.Ft</div>
+						</div>
+						<ul class="pricing-details">
+							<li>BASEMENT HEIGHT 5 FEET</li>
+							<li>FIRST QUALITY CHAMBER BRICKS</li>
+							<li>BRANDED TMT STEELS</li>
+							<li>2% x 2% VITRIFIED TILES</li>
+							<li>MAIN DOOR TEAKWOOD</li>
+						</ul>
+						<!-- Extra items for Read More functionality -->
+						<div class="extra-items" style="display: none;">
+							<p>OTHER DOORS & WINDOWS<br> KONGU WITH ENAMEL PAINT</p>
+							<p>FINOLEX WIRES</p>
+							<p>INVERTER WIRING</p>
+							<p>BRANDED SWITCHES</p>
+							<p>GRANITE COOKING PLATFORM</p>
+							<p>BRANDED CLOSET WITH FLOOR<br> MOUNTED</p>
+							<p>WALL MIXER</p>
+							<p>SINK WITH STAINLESS STEEL</p>
+							<p>WALL PUTTY FOR INTERIORS</p>
+							<p>WALL ONLY</p>
+							<p>INTERIOR & EXTERIOR EMULSION<br> PAINT - IV GRADE PAINT</p>
 
-		
-    </div>
-    <button class="read-more-btn" onclick="toggleReadMore(this)">Read More</button>
-</div>
+							
+						</div>
+						<button class="read-more-btn" onclick="toggleReadMore(this)">Read More</button>
+					</div>
 
 			
 						<!-- Pricing Plan 2 -->
@@ -1701,153 +2455,13 @@ transform: scale(1.05); /* Optional: Slight zoom effect on hover */
             </section>
             <!-- Testimonial End -->
 
-            <!-- Client Start --> 
-            <section class="section-lgb pbmit-bg-color-light">
-				<div class="container">
-					<div class="swiper-slider" data-autoplay="true" data-loop="true" data-dots="false" data-arrows="false" data-columns="6" data-margin="0" data-effect="slide">
-						<div class="swiper-wrapper">
-							<!-- Slide1 -->
-							<article class="pbmit-client-style-1 swiper-slide">
-								<div class="pbmit-border-wrapper">
-									<div class="pbmit-client-wrapper pbmit-client-with-hover-img">
-										<h4 class="pbmit-hide">Client 12</h4>
-										<div class="pbmit-client-hover-img">
-											<img src="images/homepage-1/client/client-global-01.png" class="img-fluid" alt="">
-
-										</div>
-										<div class="pbmit-featured-img-wrapper">
-											<div class="pbmit-featured-wrapper">
-												<img src="images/homepage-1/client/client-grey-01.png" class="img-fluid" alt="">
-											</div>
-										</div>
-									</div>
-								</div>
-							</article>
-							<!-- Slide2 -->
-							<article class="pbmit-client-style-1 swiper-slide">
-								<div class="pbmit-border-wrapper">
-									<div class="pbmit-client-wrapper pbmit-client-with-hover-img">
-										<h4 class="pbmit-hide">Client 12</h4>
-										<div class="pbmit-client-hover-img">
-											<img src="images/homepage-1/client/client-global-02.png" class="img-fluid" alt="">
-										</div>
-										<div class="pbmit-featured-img-wrapper">
-											<div class="pbmit-featured-wrapper">
-												<img src="images/homepage-1/client/client-grey-02.png" class="img-fluid" alt="">
-											</div>
-										</div>
-									</div>
-								</div>
-							</article>
-							<!-- Slide3 -->
-							<article class="pbmit-client-style-1 swiper-slide">
-								<div class="pbmit-border-wrapper">
-									<div class="pbmit-client-wrapper pbmit-client-with-hover-img">
-										<h4 class="pbmit-hide">Client 12</h4>
-										<div class="pbmit-client-hover-img">
-											<img src="images/homepage-1/client/client-global-03.png" class="img-fluid" alt="">
-										</div>
-										<div class="pbmit-featured-img-wrapper">
-											<div class="pbmit-featured-wrapper">
-												<img src="images/homepage-1/client/client-grey-03.png" class="img-fluid" alt="">
-											</div>
-										</div>
-									</div>
-								</div>
-							</article>
-							<!-- Slide4 -->
-							<article class="pbmit-client-style-1 swiper-slide">
-								<div class="pbmit-border-wrapper">
-									<div class="pbmit-client-wrapper pbmit-client-with-hover-img">
-										<h4 class="pbmit-hide">Client 12</h4>
-										<div class="pbmit-client-hover-img">
-											<img src="images/homepage-1/client/client-global-04.png" class="img-fluid" alt="">
-										</div>
-										<div class="pbmit-featured-img-wrapper">
-											<div class="pbmit-featured-wrapper">
-												<img src="images/homepage-1/client/client-grey-04.png" class="img-fluid" alt="">
-											</div>
-										</div>
-									</div>
-								</div>
-							</article>
-							<!-- Slide5 -->
-							<article class="pbmit-client-style-1 swiper-slide">
-								<div class="pbmit-border-wrapper">
-									<div class="pbmit-client-wrapper pbmit-client-with-hover-img">
-										<h4 class="pbmit-hide">Client 12</h4>
-										<div class="pbmit-client-hover-img">
-											<img src="images/homepage-1/client/client-global-05.png" class="img-fluid" alt="">
-										</div>
-										<div class="pbmit-featured-img-wrapper">
-											<div class="pbmit-featured-wrapper">
-												<img src="images/homepage-1/client/client-grey-05.png" class="img-fluid" alt="">
-											</div>
-										</div>
-									</div>
-								</div>
-							</article>
-							<!-- Slide6 -->
-							<article class="pbmit-client-style-1 swiper-slide">
-								<div class="pbmit-border-wrapper">
-									<div class="pbmit-client-wrapper pbmit-client-with-hover-img">
-										<h4 class="pbmit-hide">Client 12</h4>
-										<div class="pbmit-client-hover-img">
-											<img src="images/homepage-1/client/client-global-06.png" class="img-fluid" alt="">
-										</div>
-										<div class="pbmit-featured-img-wrapper">
-											<div class="pbmit-featured-wrapper">
-												<img src="images/homepage-1/client/client-grey-06.png" class="img-fluid" alt="">
-											</div>
-										</div>
-									</div>
-								</div>
-							</article>
-							<!-- Slide7 -->
-							<article class="pbmit-client-style-1 swiper-slide">
-								<div class="pbmit-border-wrapper">
-									<div class="pbmit-client-wrapper pbmit-client-with-hover-img">
-										<h4 class="pbmit-hide">Client 12</h4>
-										<div class="pbmit-client-hover-img">
-											<img src="images/homepage-1/client/client-global-07.png" class="img-fluid" alt="">
-										</div>
-										<div class="pbmit-featured-img-wrapper">
-											<div class="pbmit-featured-wrapper">
-												<img src="images/homepage-1/client/client-grey-07.png" class="img-fluid" alt="">
-											</div>
-										</div>
-									</div>
-								</div>
-							</article>
-							<!-- Slide8 -->
-							<article class="pbmit-client-style-1 swiper-slide">
-								<div class="pbmit-border-wrapper">
-									<div class="pbmit-client-wrapper pbmit-client-with-hover-img">
-										<h4 class="pbmit-hide">Client 12</h4>
-										<div class="pbmit-client-hover-img">
-											<img src="images/homepage-1/client/client-global-08.png" class="img-fluid" alt="">
-										</div>
-										<div class="pbmit-featured-img-wrapper">
-											<div class="pbmit-featured-wrapper">
-												<img src="images/homepage-1/client/client-grey-08.png" class="img-fluid" alt="">
-											</div>
-										</div>
-									</div>
-								</div>
-							</article>
-						</div>
-					</div>
-				</div>
-            </section>
-            <!-- Client End -->
-
+            
 			<!-- Video Start -->
 			<section class="pbmit-bg-color-secondary video-section-one fadeIn animated animated-slow"> 
 				<div class="pbmit-bg-overlay"></div>
 				<div class="container">
 					<div class="text-center">
 						<div class="pbmit-heading-subheading-style-1 animation-style4">
-							<h4 class="pbmit-subtitle">Emergency call 8056080641</h4>
 							<h2 class="pbmit-title">We make the creative interior <br>solutions for <span id="js-rotating">manufacture, development, composition, explanation</span></h2>
 						</div>
 						<div class="play-button">
@@ -1859,179 +2473,6 @@ transform: scale(1.05); /* Optional: Slight zoom effect on hover */
 				</div>
 			</section>
 			<!-- Video Start -->
-
-			<!-- Blog Start -->
-<section class="section-md">
-	<div class="container">
-		<div class="row align-items-center">
-			<div class="col-md-6">
-				<div class="pbmit-heading-subheading animation-style4">
-					<h4 class="pbmit-subtitle">Our Expertise</h4>
-					<h2 class="pbmit-title">Latest Insights & Tips</h2>
-				</div>
-			</div>
-			<div class="col-md-6">
-				<div class="blog-btn">
-					<a class="pbmit-btn pbmit-btn-outline" href="blog-grid-col-4.html">
-						<span class="pbmit-button-content-wrapper">
-							<span class="pbmit-button-text">Explore All Blogs</span>
-						</span>
-					</a>
-				</div>
-			</div>
-		</div>
-		<div class="row g-0 align-items-center">
-			<div class="col-md-12 col-xl-4">
-				<div class="row">
-					<div class="blog-one-left-col">
-						<article class="pbmit-ele-blog pbmit-blog-style-2 col-md-12">
-							<div class="post-item">
-								<div class="pbminfotech-box-content">
-									<div class="pbminfotech-content-inner">
-										<div class="pbmit-featured-img-wrapper">
-											<div class="pbmit-featured-wrapper">
-												<img src="images/homepage-1/blog/blog-01.jpg" class="img-fluid" alt=""></div>
-										</div>
-										<div class="pbmit-meta-wraper">
-											<div class="pbmit-meta-date-wrapper pbmit-meta-line">
-												<div class="pbmit-meta-date">
-													<span class="pbmit-post-date">
-														<i class="pbmit-base-icon-calendar-3"></i>June 15, 2024
-													</span>
-												</div>
-											</div>
-											<div class="pbmit-meta-author pbmit-meta-line">
-												<span class="pbmit-post-author">
-													<i class="pbmit-base-icon-user-3"></i>
-													<span>By</span>admin
-												</span>
-											</div>
-											<div class="pbmit-content-wrapper">
-												<h3 class="pbmit-post-title">
-													<a href="#">Sustainable Materials in Modern Interior Design</a>
-												</h3>
-											</div>
-										</div>
-									</div>
-								</div>
-							</div>
-						</article>
-						<article class="pbmit-ele-blog pbmit-blog-style-2 col-md-12">
-							<div class="post-item">
-								<div class="pbminfotech-box-content">
-									<div class="pbminfotech-content-inner">
-										<div class="pbmit-featured-img-wrapper">
-											<div class="pbmit-featured-wrapper">
-												<img src="images/homepage-1/blog/blog-02.jpg" class="img-fluid" alt=""></div>
-										</div>
-										<div class="pbmit-meta-wraper">
-											<div class="pbmit-meta-date-wrapper pbmit-meta-line">
-												<div class="pbmit-meta-date">
-													<span class="pbmit-post-date">
-														<i class="pbmit-base-icon-calendar-3"></i>June 10, 2024
-													</span>
-												</div>
-											</div>
-											<div class="pbmit-meta-author pbmit-meta-line">
-												<span class="pbmit-post-author">
-													<i class="pbmit-base-icon-user-3"></i>
-													<span>By</span>admin
-												</span>
-											</div>
-											<div class="pbmit-content-wrapper">
-												<h3 class="pbmit-post-title">
-													<a href="#">Maximizing Small Space: Tips for Studio Apartments</a>
-												</h3>
-											</div>
-										</div>
-									</div>
-								</div>
-							</div>
-						</article>
-						<article class="pbmit-ele-blog pbmit-blog-style-2 col-md-12">
-							<div class="post-item">
-								<div class="pbminfotech-box-content">
-									<div class="pbminfotech-content-inner">
-										<div class="pbmit-featured-img-wrapper">
-											<div class="pbmit-featured-wrapper">
-												<img src="images/homepage-1/blog/blog-03.jpg" class="img-fluid" alt=""></div>
-										</div>
-										<div class="pbmit-meta-wraper">
-											<div class="pbmit-meta-date-wrapper pbmit-meta-line">
-												<div class="pbmit-meta-date">
-													<span class="pbmit-post-date">
-														<i class="pbmit-base-icon-calendar-3"></i>June 05, 2024
-													</span>
-												</div>
-											</div>
-											<div class="pbmit-meta-author pbmit-meta-line">
-												<span class="pbmit-post-author">
-													<i class="pbmit-base-icon-user-3"></i>
-													<span>By</span>admin
-												</span>
-											</div>
-											<div class="pbmit-content-wrapper">
-												<h3 class="pbmit-post-title">
-													<a href="#">The Future of Smart Homes and Technology Integration</a>
-												</h3>
-											</div>
-										</div>
-									</div>
-								</div>
-							</div>
-						</article>
-					</div>
-				</div>
-			</div>
-			<div class="col-md-12 col-xl-8">
-				<div class="blog-one-right-col">
-					<article class="pbmit-ele-blog pbmit-blog-style-3">
-						<div class="post-item d-flex">
-							<div class="pbmit-featured-container">
-								<div class="pbmit-bg-image" style="background-image:url('images/homepage-1/blog/blog-04b.jpg')">
-									<div class="pbmit-featured-img-wrapper">
-										<div class="pbmit-featured-wrapper">
-											<img src="#" class="img-fluid" alt="blog-01">
-										</div>
-									</div>
-								</div>
-							</div>
-							<div class="pbminfotech-box-wrap">
-								<div class="pbminfotech-box-content">
-									<div class="pbmit-date-admin-wraper d-flex align-items-center">
-										<div class="pbmit-meta-date pbmit-meta-line">
-											<span class="pbmit-post-date">
-												<i class="pbmit-base-icon-calendar-3"></i>June 01, 2024
-											</span>
-										</div>
-										<div class="pbmit-meta-author pbmit-meta-line">
-										<span class="pbmit-post-author">
-											<i class="pbmit-base-icon-user-3"></i>
-											<span>By</span>admin
-										</span>
-										</div>
-									</div>
-									<h3 class="pbmit-post-title">
-										<a href="#">Choosing the Right Color Scheme for Your Living Room</a>
-									</h3>
-									<div class="pbminfotech-box-desc">
-										Understanding how colors can influence mood and space dynamics.
-									</div>
-								</div>
-								<a class="pbmit-blog-btn" href="#">
-									<span class="pbmit-button-icon">
-										<i class="pbmit-base-icon-pbmit-up-arrow"></i>
-									</span>
-								</a>
-							</div>
-						</div>
-					</article>
-				</div>
-			</div>
-		</div>
-	</div>
-</section>
-<!-- Blog End -->
 
 
         </div>
@@ -2088,11 +2529,9 @@ transform: scale(1.05); /* Optional: Slight zoom effect on hover */
 		  
 				<!-- Newsletter -->
 				<div class="col-md-4 subscribe-section">
-					<h5 class="subscribe-title">Subscribe to the Newsletter!</h5>
-					<p class="subscribe-text">Get the latest news & updates</p>
+					<h5 class="subscribe-title">Get Your Quotes Today</h5>
 					<form class="subscribe-form">
-					  <input type="email" placeholder="Email Address" class="subscribe-input">
-					  <button type="submit" class="subscribe-button">Subscribe Now</button>
+					  <button type="button" class="subscribe-button" data-toggle="modal" data-target="#exampleModal">Apply Now</button>
 					</form>
 					<div class="social-icons">
 					  <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
@@ -2107,7 +2546,7 @@ transform: scale(1.05); /* Optional: Slight zoom effect on hover */
 		  
 			  <!-- Footer Bottom -->
 			  <div style="text-align: center; margin-top: 20px; border-top: 1px solid white; padding-top: 10px;">
-				<p>Copyright © 2024 Nearlook - Mart Pvt Ltd. All rights reserved.</p>
+				<p>Copyright © 2026 Nearlook - Mart Pvt Ltd. All rights reserved.</p>
 				<p>
 					<a href="privacy_policy.html" style="color: orange; text-decoration: none;">Privacy Policy</a> |
 					<a href="terms_of_service.html" style="color: orange; text-decoration: none;">Terms & Conditions</a>
@@ -2364,9 +2803,41 @@ transform: scale(1.05); /* Optional: Slight zoom effect on hover */
    
 	
 
+<script>
 
 
+<script>
+function submitConsultForm(e) {
+    e.preventDefault();
+    var name    = document.getElementById("cf_name").value.trim();
+    var phone   = document.getElementById("cf_phone").value.trim();
+    var email   = document.getElementById("cf_email").value.trim();
+    var subject = document.getElementById("cf_subject").value.trim();
+    var message = document.getElementById("cf_message").value.trim();
 
+    // Send to Web3Forms
+    var formData = new FormData();
+    formData.append("access_key", "YOUR_ACCESS_KEY_HERE");
+    formData.append("subject", "New Consultation Booking - The Nook Interiors");
+    formData.append("name", name);
+    formData.append("phone", phone);
+    formData.append("email", email);
+    formData.append("subject_field", subject);
+    formData.append("message", message);
+    fetch("https://api.web3forms.com/submit", { method: "POST", body: formData });
+
+    // Open WhatsApp with the enquiry details
+    var wa = "New Booking Enquiry%0A%0A"
+           + "Name: " + encodeURIComponent(name) + "%0A"
+           + "Phone: " + encodeURIComponent(phone) + "%0A"
+           + "Email: " + encodeURIComponent(email) + "%0A"
+           + "Subject: " + encodeURIComponent(subject) + "%0A"
+           + "Message: " + encodeURIComponent(message);
+    window.open("https://wa.me/918056080641?text=" + wa, "_blank");
+
+    document.getElementById("consultForm").reset();
+}
+</script>
 </body>
 
 <!-- Mirrored from xinterio-demo.pbminfotech.com/html-demo/index.html by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 19 Dec 2024 12:03:44 GMT -->
